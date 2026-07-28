@@ -28,6 +28,10 @@ Python (conhecimentos)
 
 Lua
 
+Design Gráfico
+
+Fotografia
+
 📂 Projetos em destaque
 
 🔹 Landing Pages Responsivas
