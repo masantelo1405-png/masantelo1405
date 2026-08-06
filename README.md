@@ -26,7 +26,7 @@ Java (conhecimentos)
 
 Python (conhecimentos)
 
-Lua
+Lua (conhecimentos)
 
 Design Gráfico
 
